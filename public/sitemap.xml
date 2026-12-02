@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sitemap for Sahraan Ahlam's portfolio (single page).
+  NO domain name has been chosen yet. Replace https://example.com with your
+  real domain (e.g. after setting VITE_SITE_URL) and keep it in sync with
+  public/robots.txt. Section anchors are listed for crawler convenience.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.com/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url><loc>https://example.com/#about</loc></url>
+  <url><loc>https://example.com/#approach</loc></url>
+  <url><loc>https://example.com/#skills</loc></url>
+  <url><loc>https://example.com/#projects</loc></url>
+  <url><loc>https://example.com/#services</loc></url>
+  <url><loc>https://example.com/#contact</loc></url>
+</urlset>

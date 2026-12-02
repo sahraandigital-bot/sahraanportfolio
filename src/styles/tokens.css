@@ -1,0 +1,37 @@
+/* ============================================================
+   DESIGN TOKENS — Sahraan Ahlam · premium black + orange
+   ============================================================ */
+:root {
+  /* Palette (exact per brief) */
+  --bg: #080808;            /* primary background */
+  --bg-2: #111111;          /* secondary background */
+  --card: #151515;          /* card background */
+  --accent: #ff6a24;        /* primary accent */
+  --accent-2: #f04a16;      /* secondary accent */
+  --accent-rgb: 255 106 36;
+  --text: #f5f5f5;          /* main text */
+  --muted: #a1a1a1;         /* muted text */
+  --border: rgba(255, 255, 255, 0.09);   /* subtle borders */
+  --border-strong: rgba(255, 255, 255, 0.16);
+
+  /* Orange gradients */
+  --grad-accent: linear-gradient(120deg, var(--accent-2), var(--accent));
+  --grad-text: linear-gradient(100deg, #ffb078, var(--accent) 55%, var(--accent-2));
+
+  /* Typography */
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', system-ui, sans-serif;
+  --font-body: 'Inter Variable', 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  /* Layout */
+  --container: 1240px;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+  --nav-h: 76px;
+  --section-pad: clamp(5rem, 12vw, 11rem);
+  --radius: 18px;
+  --radius-sm: 10px;
+}

@@ -1,0 +1,7 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+
+# NOTE: No domain name has been chosen yet.
+# Replace https://example.com with your real domain, then rebuild.
+Sitemap: https://example.com/sitemap.xml
